@@ -1,0 +1,16 @@
+#Variables: Create a program to calculate your monthly salary savings.
+totalSalary = int(input("Salary: "))
+print(totalSalary)
+rent = int(input("Rent: "))
+print(rent)
+travel = int(input("Travel Expense: "))
+print(travel)
+food = int(input("Food: "))
+print(food)
+skinHairCare = int(input("Skin and Hair Care Expense: "))
+print(skinHairCare)
+personal = int(input("Personal Expense: "))
+print(personal)
+
+savings = totalSalary - (rent+travel+food+skinHairCare+personal)
+print("Savings: ", savings)
